@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Game</title>
+    <link rel="stylesheet" href="prova.css">
+</head>
+<body>
+<div id="container">
+    <fieldset id="field-aura" class="nothidden">
+        
+        <img src="https://static.wikia.nocookie.net/pokemon-vpk/images/4/45/Pok%C3%A9_Bola.png/revision/latest?cb=20160904234552&path-prefix=pt-br">
+            
+        <h2 class="sapekas">Escreva seu nome</h2>
+        <input type="text" id="nome" class="sapekas"></input> 
+        <br>
+        <button id="btn-portal" type="submit" class="sapekas">Mande seu nome</button>
+
+    </fieldset>
+
+        <div id="loader" class="hidden">
+            <div class="portal-loader"></div>
+            <p>Carregando...</p>
+        </div>
+
+        <div id="cards-container">
+            <!-- Os cards dos personagens aparecerão aqui -->
+            <div id="div-resultado-top"> 
+                
+            </div>
+
+            <div id="div-resultado-button">
+                
+            </div>    
+        </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
